@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University Club Membership Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="form-container">
+
+        <h1 id="heading">University Club Membership Registration</h1>
+        <form id="regForm">
+
+            <label for="fname">First Name:</label>
+            <input type="text" id="fname" placeholder="Enter your first name" required>
+            <p class="error-message" id="fnameError"></p>
+
+            <label for="lname">Last Name:</label>
+            <input type="text" id="lname" placeholder="Enter your last name" required>
+            <p class="error-message" id="lnameError"></p>
+
+            <label for="email">Email Address </label>
+            <input type="email" id="email" placeholder="Enter your email address" required>
+            <p class="error-message" id="emailError"></p>
+
+            <label for="password">Password</label>
+            <input type="password" id="password" placeholder="Enter your password" required>
+            <p class="error-message" id="passwordError"></p>
+
+            <label>Gender</label>
+            <div class="radio-group">
+                <input type="radio" name="gender" value="male">Male</label>
+                <input type="radio" name="gender" value="female">Female</label>
+                <input type="radio" name="gender" value="other">Other</label>
+            </div>
+            <p class="error-message" id="genderError"></p>
+
+            <label>Interested Club</label>
+            <div class="checkbox-group">
+                <label><input type="checkbox" name="club" value="Shomoy club">Shomoy Club</label>
+                <label><input type="checkbox" name="club" value="Computer club">Computer Club</label>
+                <label><input type="checkbox" name="club" value="Drama club">Drama Club</label>
+                <label><input type="checkbox" name="club" value="Sports club">Sports Club</label>
+            </div>
+            <p class="error-message" id="clubError"></p>
+
+            <label for="category">Club Category</label>
+        <select id="category">
+            <option value="" selected disabled>-- Select Category --</option>
+            <option value="Academic">Academic</option>
+            <option value="Sports">Sports</option>
+            <option value="Cultural">Cultural</option>
+            <option value="Social">Social Work</option>
+        </select>
+        <p class="error" id="categoryError"></p>
+
+        <label for="reason">Why do you want to join?</label>
+        <textarea id="reason" rows="4" placeholder="Write at least 20 characters"></textarea>
+        <p class="error" id="reasonError"></p>
+
+        <div class="buttons">
+            <button type="submit" id="submitBtn">Submit</button>
+            <button type="reset" id="resetBtn">Reset</button>
+
+        </div>
+        </form>
+
+        <div class="result" id="resultBox">
+
+            <h2>Registration Summary</h2>
+            <p id="summaryOutput"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
